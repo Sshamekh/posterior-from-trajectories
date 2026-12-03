@@ -1,0 +1,87 @@
+prior sd of (log h, log c, log b): [0.337 0.199 0.089]
+
+=== X trajectory, 2 MTU   (L96_100mtu_X_temporal_T200_dt1_s102) ===
+  least-constrained (largest-variance) direction in (log h, log c, log b)
+    mean over 7650 rows : [-0.75   0.653 -0.107]   c:b ratio -6.12
+    pooled covariance        : [-0.759  0.642 -0.108]   c:b ratio -5.97
+    cos to hc/b  (0,1,1)   : 0.386
+    cos to hc/b^2 (0,2,1)  : 0.537
+    cos to h alone (1,0,0) : 0.750
+    per-row c:b ratio, median -6.02, IQR -7.21 to -5.04
+  relative to the prior (7650 rows): posterior/prior variance ratio along
+    log(hc/b)   (1,1,-1)     median 0.088   IQR 0.051 to 0.170
+    log(hc/b^2) (1,1,-2)     median 0.068   IQR 0.039 to 0.145
+    log h       (1,0,0)      median 0.281   IQR 0.200 to 0.378
+    log c       (0,1,0)      median 0.731   IQR 0.584 to 0.886
+    log b       (0,0,1)      median 0.786   IQR 0.717 to 0.819
+    log(c b)    (0,1,1)      median 0.824   IQR 0.700 to 0.940
+    log(c b^2)  (0,1,2)      median 0.872   IQR 0.774 to 0.938
+  generalized eigen-directions (log h, log c, log b), ratio:
+    ratio 0.082  direction [ 0.484  0.35  -0.802]
+    ratio 0.824  direction [-0.244  0.97   0.003]
+    ratio 0.862  direction [0.097 0.068 0.993]
+
+=== X trajectory, 100 MTU   (L96_100mtu_X_temporal_T10000_dt20_s42) ===
+  least-constrained (largest-variance) direction in (log h, log c, log b)
+    mean over 7650 rows : [-0.683  0.725 -0.085]   c:b ratio -8.48
+    pooled covariance        : [-0.686  0.722 -0.087]   c:b ratio -8.33
+    cos to hc/b  (0,1,1)   : 0.452
+    cos to hc/b^2 (0,2,1)  : 0.610
+    cos to h alone (1,0,0) : 0.683
+    per-row c:b ratio, median -7.24, IQR -10.10 to -5.96
+  relative to the prior (7650 rows): posterior/prior variance ratio along
+    log(hc/b)   (1,1,-1)     median 0.046   IQR 0.033 to 0.065
+    log(hc/b^2) (1,1,-2)     median 0.028   IQR 0.020 to 0.044
+    log h       (1,0,0)      median 0.230   IQR 0.191 to 0.275
+    log c       (0,1,0)      median 0.745   IQR 0.650 to 0.841
+    log b       (0,0,1)      median 0.767   IQR 0.690 to 0.811
+    log(c b)    (0,1,1)      median 0.838   IQR 0.761 to 0.922
+    log(c b^2)  (0,1,2)      median 0.879   IQR 0.815 to 0.933
+  generalized eigen-directions (log h, log c, log b), ratio:
+    ratio 0.021  direction [ 0.498  0.361 -0.788]
+    ratio 0.818  direction [-0.203  0.425 -0.882]
+    ratio 0.861  direction [0.004 0.385 0.923]
+
+=== (X,Ybar) statistics, 100 MTU   (L96_100mtu_XY_ces_T10000_dt20_s42) ===
+  least-constrained (largest-variance) direction in (log h, log c, log b)
+    mean over 7650 rows : [-0.721  0.653 -0.233]   c:b ratio -2.81
+    pooled covariance        : [-0.831  0.501 -0.242]   c:b ratio -2.07
+    cos to hc/b  (0,1,1)   : 0.297
+    cos to hc/b^2 (0,2,1)  : 0.480
+    cos to h alone (1,0,0) : 0.721
+    per-row c:b ratio, median -1.66, IQR -2.28 to -0.93
+  relative to the prior (7650 rows): posterior/prior variance ratio along
+    log(hc/b)   (1,1,-1)     median 0.071   IQR 0.028 to 0.114
+    log(hc/b^2) (1,1,-2)     median 0.052   IQR 0.024 to 0.084
+    log h       (1,0,0)      median 0.085   IQR 0.057 to 0.141
+    log c       (0,1,0)      median 0.212   IQR 0.128 to 0.358
+    log b       (0,0,1)      median 0.148   IQR 0.117 to 0.189
+    log(c b)    (0,1,1)      median 0.180   IQR 0.082 to 0.284
+    log(c b^2)  (0,1,2)      median 0.151   IQR 0.069 to 0.228
+  generalized eigen-directions (log h, log c, log b), ratio:
+    ratio 0.011  direction [ 0.305  0.007 -0.952]
+    ratio 0.195  direction [0.181 0.49  0.853]
+    ratio 0.327  direction [-0.187  0.491 -0.851]
+
+=== (X,Ybar) trajectory, 2 MTU   (L96_100mtu_XU_temporal_T200_dt1_s42) ===
+  least-constrained (largest-variance) direction in (log h, log c, log b)
+    mean over 7650 rows : [-0.679  0.68  -0.278]   c:b ratio -2.45
+    pooled covariance        : [-0.671  0.689 -0.274]   c:b ratio -2.52
+    cos to hc/b  (0,1,1)   : 0.284
+    cos to hc/b^2 (0,2,1)  : 0.484
+    cos to h alone (1,0,0) : 0.679
+    per-row c:b ratio, median -2.28, IQR -2.50 to -2.14
+  relative to the prior (7650 rows): posterior/prior variance ratio along
+    log(hc/b)   (1,1,-1)     median 0.013   IQR 0.011 to 0.018
+    log(hc/b^2) (1,1,-2)     median 0.032   IQR 0.026 to 0.045
+    log h       (1,0,0)      median 0.057   IQR 0.048 to 0.071
+    log c       (0,1,0)      median 0.160   IQR 0.123 to 0.229
+    log b       (0,0,1)      median 0.195   IQR 0.164 to 0.244
+    log(c b)    (0,1,1)      median 0.066   IQR 0.052 to 0.101
+    log(c b^2)  (0,1,2)      median 0.044   IQR 0.039 to 0.064
+  generalized eigen-directions (log h, log c, log b), ratio:
+    ratio 0.008  direction [ 0.681  0.385 -0.624]
+    ratio 0.065  direction [-0.023  0.411  0.911]
+    ratio 0.390  direction [-0.133  0.38  -0.915]
+
+Reading: in raw log coordinates the free direction is dominated by the parameters with the widest priors.  Use the prior-relative block: the combination with the SMALLEST posterior/prior variance ratio is the one the data identify, and the generalized eigen-direction with ratio near 1 is the one they leave free.

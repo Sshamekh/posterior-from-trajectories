@@ -1,0 +1,591 @@
+346/346 runs present, 114 configurations
+
+
+===== l63_canonical2_100mtu =====
+  -/ces T=50 dt=1                          n=3
+      mean  -18142229418717254516736.000 -267772617494388576.000 -6087633593525.745   (   rho  sigma   beta)
+      sd    25656986895634095144960.000 378687667292707392.000 8609213990723.280
+      best  -54426688256151763550208.000 -803317852483165696.000 -18262900780578.805   <- lowest validation NLL
+  -/ces T=100 dt=1                         n=3
+      mean   0.945  0.686  0.738   (   rho  sigma   beta)
+      sd     0.022  0.095  0.018
+      best   0.965  0.775  0.761   <- lowest validation NLL
+  -/ces T=500 dt=1                         n=3
+      mean   0.980  0.773  0.933   (   rho  sigma   beta)
+      sd     0.004  0.017  0.002
+      best   0.985  0.798  0.934   <- lowest validation NLL
+  -/ces T=1000 dt=1                        n=3
+      mean   0.978  0.833  0.977   (   rho  sigma   beta)
+      sd     0.007  0.006  0.001
+      best   0.986  0.838  0.977   <- lowest validation NLL
+  -/ces T=1000 dt=20                       n=3
+      mean   0.988  0.384  0.940   (   rho  sigma   beta)
+      sd     0.002  0.049  0.006
+      best   0.988  0.425  0.945   <- lowest validation NLL
+  -/ces T=10000 dt=20                      n=3
+      mean   0.985  0.824  0.992   (   rho  sigma   beta)
+      sd     0.009  0.032  0.002
+      best   0.997  0.853  0.993   <- lowest validation NLL
+  -/chunked T=10000 dt=20                  n=3
+      mean   0.989  0.890  0.992   (   rho  sigma   beta)
+      sd     0.004  0.005  0.001
+      best   0.987  0.897  0.993   <- lowest validation NLL
+  -/hybrid T=1000 dt=20                    n=3
+      mean   0.990  0.959  0.988   (   rho  sigma   beta)
+      sd     0.003  0.034  0.006
+      best   0.993  0.987  0.993   <- lowest validation NLL
+  -/hybrid T=1000 dt=20 noise=0.05         n=3
+      mean   0.960  0.768  0.948   (   rho  sigma   beta)
+      sd     0.037  0.216  0.043
+      best   0.989  0.932  0.987   <- lowest validation NLL
+  -/hybrid T=1000 dt=20 noise=0.2          n=3
+      mean   0.977  0.749  0.952   (   rho  sigma   beta)
+      sd     0.003  0.015  0.008
+      best   0.980  0.769  0.958   <- lowest validation NLL
+  -/hybrid T=10000 dt=20                   n=3
+      mean   0.951  0.877  0.983   (   rho  sigma   beta)
+      sd     0.036  0.036  0.016
+      best   0.967  0.911  0.994   <- lowest validation NLL
+  -/mean T=200 dt=1                        n=3
+      mean   0.762 -0.000  0.081   (   rho  sigma   beta)
+      sd     0.026  0.001  0.036
+      best   0.772 -0.000  0.122   <- lowest validation NLL
+  -/mean T=1000 dt=20                      n=3
+      mean   0.923 -0.018  0.053   (   rho  sigma   beta)
+      sd     0.009  0.011  0.003
+      best   0.935 -0.004  0.058   <- lowest validation NLL
+  -/mean T=10000 dt=20                     n=3
+      mean   0.936 -0.014  0.017   (   rho  sigma   beta)
+      sd     0.026  0.010  0.008
+      best   0.954 -0.001  0.028   <- lowest validation NLL
+  -/moments T=5 dt=1                       n=3
+      mean   0.932  0.895  0.909   (   rho  sigma   beta)
+      sd     0.012  0.037  0.046
+      best   0.937  0.939  0.961   <- lowest validation NLL
+  -/moments T=50 dt=1                      n=3
+      mean   0.934  0.937  0.833   (   rho  sigma   beta)
+      sd     0.008  0.012  0.081
+      best   0.945  0.950  0.901   <- lowest validation NLL
+  -/moments T=200 dt=1                     n=3
+      mean   0.969  0.926  0.847   (   rho  sigma   beta)
+      sd     0.014  0.035  0.065
+      best   0.981  0.950  0.890   <- lowest validation NLL
+  -/moments T=1000 dt=20                   n=3
+      mean   0.975  0.490  0.938   (   rho  sigma   beta)
+      sd     0.021  0.016  0.007
+      best   0.991  0.500  0.944   <- lowest validation NLL
+  -/moments T=1000 dt=20 noise=0.05        n=6
+      mean   0.975  0.468  0.903   (   rho  sigma   beta)
+      sd     0.017  0.028  0.007
+      best   0.987  0.502  0.897   <- lowest validation NLL
+  -/moments T=1000 dt=20 noise=0.2         n=6
+      mean   0.957  0.348  0.732   (   rho  sigma   beta)
+      sd     0.010  0.038  0.047
+      best   0.967  0.305  0.774   <- lowest validation NLL
+  -/moments T=10000 dt=20                  n=3
+      mean  -45231995630117774688256.000 -210854091931316992.000 -293789828501633335296.000   (   rho  sigma   beta)
+      sd    63967701673313120026624.000 298192716315724160.000 415481552738297708544.000
+      best  -150276.624 -248064010.917 -2493.711   <- lowest validation NLL
+  -/temporal T=5 dt=1                      n=3
+      mean   0.677  0.350  0.301   (   rho  sigma   beta)
+      sd     0.094  0.092  0.295
+      best   0.808  0.476  0.718   <- lowest validation NLL
+  -/temporal T=50 dt=1                     n=3
+      mean   0.859  0.556  0.611   (   rho  sigma   beta)
+      sd     0.158  0.507  0.464
+      best   0.979  0.968  0.974   <- lowest validation NLL
+  -/temporal T=200 dt=1                    n=3
+      mean   0.964  0.297  0.315   (   rho  sigma   beta)
+      sd     0.022  0.474  0.474
+      best   0.995  0.967  0.986   <- lowest validation NLL
+  -/temporal T=200 dt=1 noise=0.05         n=3
+      mean   0.974 -0.019  0.132   (   rho  sigma   beta)
+      sd     0.012  0.034  0.134
+      best   0.990  0.014  0.321   <- lowest validation NLL
+  -/temporal T=200 dt=1 noise=0.2          n=3
+      mean   0.960 -0.027  0.035   (   rho  sigma   beta)
+      sd     0.017  0.009  0.042
+      best   0.980 -0.035  0.031   <- lowest validation NLL
+  -/temporal T=200 dt=5                    n=3
+      mean   0.977 -0.002  0.367   (   rho  sigma   beta)
+      sd     0.018  0.022  0.248
+      best   0.988 -0.005  0.631   <- lowest validation NLL
+  -/temporal T=200 dt=20                   n=3
+      mean   0.949  0.296  0.352   (   rho  sigma   beta)
+      sd     0.041  0.454  0.455
+      best   0.986  0.937  0.995   <- lowest validation NLL
+  -/temporal T=200 dt=50                   n=3
+      mean   0.984  0.885  0.977   (   rho  sigma   beta)
+      sd     0.002  0.021  0.003
+      best   0.982  0.905  0.981   <- lowest validation NLL
+  -/temporal T=200 dt=50 noise=0.05        n=3
+      mean   0.957  0.591  0.918   (   rho  sigma   beta)
+      sd     0.012  0.029  0.012
+      best   0.965  0.610  0.926   <- lowest validation NLL
+  -/temporal T=200 dt=50 noise=0.2         n=3
+      mean   0.790  0.065  0.570   (   rho  sigma   beta)
+      sd     0.021  0.041  0.024
+      best   0.811  0.092  0.590   <- lowest validation NLL
+  -/temporal T=1000 dt=20                  n=3
+      mean   0.988  0.279  0.784   (   rho  sigma   beta)
+      sd     0.006  0.455  0.298
+      best   0.991  0.923  0.996   <- lowest validation NLL
+  -/temporal T=10000 dt=20                 n=3
+      mean   0.976  0.306  0.447   (   rho  sigma   beta)
+      sd     0.012  0.461  0.400
+      best   0.988  0.957  0.996   <- lowest validation NLL
+  -/temporal_last T=5 dt=1                 n=3
+      mean   0.626  0.285  0.098   (   rho  sigma   beta)
+      sd     0.006  0.012  0.002
+      best   0.618  0.269  0.101   <- lowest validation NLL
+  -/temporal_last T=50 dt=1                n=3
+      mean   0.883  0.646  0.671   (   rho  sigma   beta)
+      sd     0.122  0.443  0.417
+      best   0.970  0.956  0.970   <- lowest validation NLL
+  -/temporal_last T=200 dt=1               n=3
+      mean   0.985  0.392  0.643   (   rho  sigma   beta)
+      sd     0.003  0.422  0.447
+      best   0.987  0.971  0.984   <- lowest validation NLL
+  -/temporal_last T=1000 dt=20             n=3
+      mean   0.982 -0.019  0.339   (   rho  sigma   beta)
+      sd     0.003  0.001  0.434
+      best   0.981 -0.020  0.950   <- lowest validation NLL
+  -/temporal_last T=10000 dt=20            n=3
+      mean   0.887 -0.025 -0.069   (   rho  sigma   beta)
+      sd     0.040  0.019  0.021
+      best   0.939 -0.034 -0.099   <- lowest validation NLL
+
+===== l63_canonical_100mtu =====
+  -/ces T=1000 dt=1                        n=3
+      mean   0.988  0.697  0.989   (   rho  sigma   beta)
+      sd     0.004  0.010  0.000
+      best   0.993  0.709  0.990   <- lowest validation NLL
+  -/temporal T=1000 dt=20                  n=3
+      mean   0.973  0.580  0.684   (   rho  sigma   beta)
+      sd     0.032  0.429  0.442
+      best   0.993  0.872  0.997   <- lowest validation NLL
+  -/temporal_last T=1000 dt=20             n=3
+      mean   0.990 -0.006  0.992   (   rho  sigma   beta)
+      sd     0.007  0.008  0.002
+      best   0.998 -0.018  0.991   <- lowest validation NLL
+
+===== l63_paper_100mtu =====
+  -/ces T=1000 dt=20                       n=3
+      mean   0.358 -0.031  0.815   (   rho  sigma   beta)
+      sd     0.278  0.037  0.007
+      best   0.749  0.018  0.825   <- lowest validation NLL
+  -/ces T=10000 dt=20                      n=3
+      mean   0.892  0.492  0.949   (   rho  sigma   beta)
+      sd     0.061  0.028  0.003
+      best   0.892  0.529  0.951   <- lowest validation NLL
+  -/chunked T=10000 dt=20                  n=3
+      mean   0.862  0.679  0.970   (   rho  sigma   beta)
+      sd     0.066  0.023  0.001
+      best   0.950  0.710  0.971   <- lowest validation NLL
+  -/hybrid T=1000 dt=20                    n=3
+      mean   0.704  0.168  0.911   (   rho  sigma   beta)
+      sd     0.103  0.031  0.030
+      best   0.840  0.209  0.950   <- lowest validation NLL
+  -/hybrid T=10000 dt=20                   n=3
+      mean   0.831  0.696  0.965   (   rho  sigma   beta)
+      sd     0.072  0.111  0.019
+      best   0.910  0.849  0.992   <- lowest validation NLL
+  -/mean T=200 dt=1                        n=3
+      mean   0.633 -0.099 -0.002   (   rho  sigma   beta)
+      sd     0.006  0.035  0.010
+      best   0.639 -0.061 -0.003   <- lowest validation NLL
+  -/mean T=1000 dt=20                      n=3
+      mean   0.690 -0.110  0.041   (   rho  sigma   beta)
+      sd     0.012  0.087  0.035
+      best   0.678 -0.036  0.085   <- lowest validation NLL
+  -/mean T=10000 dt=20                     n=3
+      mean   0.448 -0.044  0.018   (   rho  sigma   beta)
+      sd     0.142  0.020  0.010
+      best   0.636 -0.073  0.005   <- lowest validation NLL
+  -/moments T=5 dt=1                       n=3
+      mean   0.510  0.406  0.699   (   rho  sigma   beta)
+      sd     0.163  0.328  0.195
+      best   0.730  0.728  0.925   <- lowest validation NLL
+  -/moments T=50 dt=1                      n=3
+      mean   0.557  0.509  0.691   (   rho  sigma   beta)
+      sd     0.187  0.099  0.102
+      best   0.783  0.629  0.811   <- lowest validation NLL
+  -/moments T=200 dt=1                     n=3
+      mean   0.557  0.497  0.866   (   rho  sigma   beta)
+      sd     0.263  0.009  0.002
+      best   0.775  0.509  0.863   <- lowest validation NLL
+  -/moments T=1000 dt=20                   n=3
+      mean   0.610 -0.009  0.805   (   rho  sigma   beta)
+      sd     0.218  0.142  0.036
+      best   0.791  0.083  0.832   <- lowest validation NLL
+  -/moments T=1000 dt=20 noise=0.05        n=3
+      mean   0.634  0.047  0.807   (   rho  sigma   beta)
+      sd     0.381  0.110  0.024
+      best   0.925  0.141  0.828   <- lowest validation NLL
+  -/moments T=1000 dt=20 noise=0.2         n=3
+      mean   0.222  0.004  0.722   (   rho  sigma   beta)
+      sd     0.372  0.085  0.010
+      best   0.663  0.094  0.735   <- lowest validation NLL
+  -/moments T=10000 dt=20                  n=3
+      mean   0.869  0.588  0.954   (   rho  sigma   beta)
+      sd     0.048  0.020  0.003
+      best   0.896  0.615  0.956   <- lowest validation NLL
+  -/temporal T=5 dt=1                      n=3
+      mean  -0.839 -1.052  0.053   (   rho  sigma   beta)
+      sd     0.891  0.724  0.307
+      best   0.343 -0.075  0.463   <- lowest validation NLL
+  -/temporal T=50 dt=1                     n=3
+      mean   0.874  0.695  0.932   (   rho  sigma   beta)
+      sd     0.020  0.076  0.019
+      best   0.846  0.762  0.959   <- lowest validation NLL
+  -/temporal T=200 dt=1                    n=3
+      mean   0.723  0.576  0.832   (   rho  sigma   beta)
+      sd     0.015  0.035  0.037
+      best   0.709  0.595  0.879   <- lowest validation NLL
+  -/temporal T=200 dt=1 noise=0.05         n=3
+      mean   0.782  0.593  0.841   (   rho  sigma   beta)
+      sd     0.110  0.223  0.126
+      best   0.872  0.824  0.980   <- lowest validation NLL
+  -/temporal T=200 dt=1 noise=0.2          n=3
+      mean   0.862  0.296  0.932   (   rho  sigma   beta)
+      sd     0.047  0.282  0.035
+      best   0.920  0.410  0.952   <- lowest validation NLL
+  -/temporal T=200 dt=5                    n=3
+      mean   0.714  0.217  0.721   (   rho  sigma   beta)
+      sd     0.204  0.462  0.270
+      best   0.939  0.671  0.989   <- lowest validation NLL
+  -/temporal T=200 dt=20                   n=3
+      mean  -0.527 -0.126  0.554   (   rho  sigma   beta)
+      sd     1.656  0.066  0.437
+      best   0.793 -0.113  0.984   <- lowest validation NLL
+  -/temporal T=200 dt=50                   n=3
+      mean   0.732  0.285  0.878   (   rho  sigma   beta)
+      sd     0.057  0.093  0.015
+      best   0.784  0.403  0.899   <- lowest validation NLL
+  -/temporal T=1000 dt=20                  n=3
+      mean   0.766  0.583  0.973   (   rho  sigma   beta)
+      sd     0.077  0.482  0.024
+      best   0.860  0.946  0.991   <- lowest validation NLL
+  -/temporal T=10000 dt=20                 n=3
+      mean   0.892  0.560  0.971   (   rho  sigma   beta)
+      sd     0.062  0.197  0.016
+      best   0.947  0.839  0.994   <- lowest validation NLL
+  -/temporal_last T=5 dt=1                 n=3
+      mean  -0.215 -0.433  0.281   (   rho  sigma   beta)
+      sd     1.009  0.672  0.286
+      best   0.650  0.074  0.549   <- lowest validation NLL
+  -/temporal_last T=50 dt=1                n=3
+      mean   0.649 -0.083  0.541   (   rho  sigma   beta)
+      sd     0.245  0.047  0.396
+      best   0.854 -0.026  0.914   <- lowest validation NLL
+  -/temporal_last T=200 dt=1               n=3
+      mean   0.609 -0.127  0.058   (   rho  sigma   beta)
+      sd     0.240  0.100  0.071
+      best   0.738 -0.088  0.159   <- lowest validation NLL
+  -/temporal_last T=1000 dt=20             n=3
+      mean   0.866  0.038  0.978   (   rho  sigma   beta)
+      sd     0.024  0.129  0.009
+      best   0.899  0.219  0.991   <- lowest validation NLL
+  -/temporal_last T=10000 dt=20            n=3
+      mean   0.938 -0.026  0.990   (   rho  sigma   beta)
+      sd     0.037  0.071  0.004
+      best   0.957  0.074  0.994   <- lowest validation NLL
+
+===== l96_100mtu =====
+  U/temporal T=200 dt=1                    n=3
+      mean   0.552  0.804  0.585  0.671   (     F      h      c      b)
+      sd     0.085  0.054  0.101  0.050
+      best   0.670  0.879  0.727  0.742   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.944  0.784  sd  0.017  0.068  best  0.968  0.877
+  U/temporal_last T=200 dt=1               n=3
+      mean   0.707  0.869  0.704  0.713   (     F      h      c      b)
+      sd     0.031  0.030  0.076  0.035
+      best   0.749  0.893  0.755  0.745   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.968  0.878  sd  0.005  0.033  best  0.972  0.898
+  X/chunked T=2000 dt=20                   n=3
+      mean   0.926  0.674  0.122  0.062   (     F      h      c      b)
+      sd     0.005  0.006  0.008  0.006
+      best   0.927  0.674  0.117  0.057   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.910  0.015  sd  0.001  0.013  best  0.909 -0.000
+  X/hybrid T=10000 dt=20                   n=3
+      mean   0.946  0.690  0.129  0.060   (     F      h      c      b)
+      sd     0.022  0.016  0.004  0.018
+      best   0.969  0.707  0.123  0.082   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.919  0.028  sd  0.016  0.003  best  0.936  0.029
+  X/mean T=1000 dt=1                       n=3
+      mean   0.425  0.295  0.014  0.017   (     F      h      c      b)
+      sd     0.028  0.015  0.009  0.011
+      best   0.457  0.302  0.001  0.015   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.433 -0.041  sd  0.005  0.023  best  0.435 -0.063
+  X/mean T=10000 dt=20                     n=3
+      mean   0.779  0.343  0.013  0.031   (     F      h      c      b)
+      sd     0.011  0.021  0.029  0.024
+      best   0.794  0.359 -0.028  0.034   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.482 -0.028  sd  0.021  0.019  best  0.497 -0.055
+  X/moments T=200 dt=1                     n=3
+      mean   0.542  0.435  0.035 -0.034   (     F      h      c      b)
+      sd     0.067  0.018  0.049  0.005
+      best   0.605  0.417 -0.033 -0.028   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.633 -0.054  sd  0.030  0.038  best  0.662 -0.108
+  X/moments T=10000 dt=20                  n=3
+      mean   0.859  0.636  0.123  0.054   (     F      h      c      b)
+      sd     0.007  0.003  0.000  0.004
+      best   0.866  0.632  0.123  0.052   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.867  0.026  sd  0.002  0.008  best  0.864  0.025
+  X/temporal T=200 dt=1                    n=3
+      mean   0.888  0.614  0.124  0.003   (     F      h      c      b)
+      sd     0.048  0.034  0.012  0.027
+      best   0.952  0.661  0.120  0.042   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.847  0.026  sd  0.033  0.003  best  0.892  0.023
+  X/temporal T=200 dt=1 noise=0.05         n=3
+      mean   0.881  0.603  0.101  0.051   (     F      h      c      b)
+      sd     0.045  0.021  0.010  0.020
+      best   0.929  0.597  0.088  0.067   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.842  0.007  sd  0.033  0.015  best  0.863 -0.013
+  X/temporal T=200 dt=1 noise=0.2          n=3
+      mean   0.888  0.628  0.111  0.062   (     F      h      c      b)
+      sd     0.034  0.026  0.013  0.004
+      best   0.928  0.658  0.105  0.056   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.853  0.019  sd  0.023  0.007  best  0.873  0.010
+  X/temporal T=200 dt=5                    n=3
+      mean   0.901  0.660  0.123  0.058   (     F      h      c      b)
+      sd     0.066  0.026  0.010  0.015
+      best   0.957  0.683  0.136  0.062   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.888  0.023  sd  0.028  0.003  best  0.918  0.022
+  X/temporal T=200 dt=20                   n=3
+      mean   0.945  0.679  0.127  0.057   (     F      h      c      b)
+      sd     0.001  0.005  0.006  0.009
+      best   0.946  0.685  0.132  0.047   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.907  0.028  sd  0.003  0.004  best  0.911  0.023
+  X/temporal T=2000 dt=20                  n=3
+      mean   0.962  0.696  0.124  0.058   (     F      h      c      b)
+      sd     0.016  0.009  0.003  0.014
+      best   0.974  0.705  0.120  0.078   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.935  0.018  sd  0.005  0.005  best  0.939  0.016
+  X/temporal T=10000 dt=20                 n=3
+      mean   0.957  0.714  0.132  0.077   (     F      h      c      b)
+      sd     0.002  0.003  0.004  0.008
+      best   0.955  0.714  0.127  0.077   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.941  0.022  sd  0.004  0.007  best  0.943  0.018
+  X/temporal_last T=200 dt=1               n=3
+      mean   0.796  0.606  0.110  0.022   (     F      h      c      b)
+      sd     0.174  0.064  0.022  0.026
+      best   0.928  0.662  0.135  0.056   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.832  0.022  sd  0.072  0.006  best  0.893  0.019
+  X/temporal_last T=2000 dt=20             n=3
+      mean   0.959  0.708  0.117  0.059   (     F      h      c      b)
+      sd     0.004  0.002  0.008  0.017
+      best   0.957  0.706  0.116  0.078   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.932  0.018  sd  0.006  0.009  best  0.936  0.022
+  X/temporal_last T=10000 dt=20            n=3
+      mean   0.952  0.702  0.125  0.053   (     F      h      c      b)
+      sd     0.036  0.010  0.007  0.011
+      best   0.978  0.713  0.115  0.066   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.934  0.017  sd  0.005  0.001  best  0.939  0.019
+  XU/temporal T=200 dt=1                   n=3
+      mean   0.935  0.904  0.723  0.759   (     F      h      c      b)
+      sd     0.028  0.019  0.063  0.018
+      best   0.961  0.921  0.772  0.768   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.978  0.870  sd  0.003  0.037  best  0.980  0.902
+  XU/temporal T=200 dt=1 noise=0.05        n=3
+      mean   0.932  0.912  0.684  0.750   (     F      h      c      b)
+      sd     0.026  0.003  0.017  0.008
+      best   0.962  0.916  0.693  0.756   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.969  0.828  sd  0.002  0.015  best  0.969  0.839
+  XU/temporal T=200 dt=1 noise=0.2         n=3
+      mean   0.925  0.913  0.669  0.741   (     F      h      c      b)
+      sd     0.015  0.004  0.009  0.007
+      best   0.945  0.915  0.667  0.742   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.959  0.804  sd  0.004  0.004  best  0.963  0.801
+  XU/temporal T=200 dt=5                   n=3
+      mean   0.958  0.920  0.700  0.738   (     F      h      c      b)
+      sd     0.006  0.002  0.016  0.006
+      best   0.964  0.917  0.681  0.738   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.969  0.810  sd  0.002  0.012  best  0.967  0.794
+  XU/temporal T=200 dt=20                  n=3
+      mean   0.931  0.815  0.516  0.476   (     F      h      c      b)
+      sd     0.010  0.006  0.009  0.008
+      best   0.944  0.821  0.524  0.487   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.933  0.609  sd  0.005  0.018  best  0.938  0.624
+  XU/temporal T=2000 dt=20                 n=3
+      mean   0.961  0.899  0.726  0.799   (     F      h      c      b)
+      sd     0.004  0.017  0.056  0.027
+      best   0.956  0.923  0.786  0.836   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.970  0.836  sd  0.005  0.024  best  0.968  0.856
+  XU/temporal T=10000 dt=20                n=3
+      mean   0.943  0.856  0.570  0.838   (     F      h      c      b)
+      sd     0.018  0.066  0.175  0.053
+      best   0.968  0.937  0.801  0.908   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.974  0.759  sd  0.007  0.085  best  0.985  0.875
+  XU/temporal_last T=200 dt=1              n=3
+      mean   0.959  0.899  0.680  0.715   (     F      h      c      b)
+      sd     0.014  0.036  0.136  0.049
+      best   0.975  0.925  0.770  0.747   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.973  0.866  sd  0.008  0.065  best  0.978  0.910
+  XU/temporal_last T=2000 dt=20            n=3
+      mean   0.963  0.826  0.556  0.708   (     F      h      c      b)
+      sd     0.007  0.032  0.088  0.023
+      best   0.971  0.798  0.480  0.685   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.972  0.772  sd  0.001  0.028  best  0.971  0.747
+  XU/temporal_last T=10000 dt=20           n=3
+      mean   0.943  0.799  0.440  0.771   (     F      h      c      b)
+      sd     0.031  0.006  0.020  0.006
+      best   0.977  0.805  0.445  0.768   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.974  0.740  sd  0.006  0.015  best  0.980  0.749
+  XY/ces T=200 dt=1                        n=3
+      mean   0.759  0.695  0.301  0.595   (     F      h      c      b)
+      sd     0.017  0.014  0.008  0.014
+      best   0.779  0.703  0.290  0.594   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.756  0.451  sd  0.003  0.006  best  0.756  0.444
+  XY/ces T=500 dt=1                        n=3
+      mean   0.854  0.781  0.398  0.712   (     F      h      c      b)
+      sd     0.004  0.003  0.008  0.009
+      best   0.859  0.785  0.387  0.721   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.840  0.550  sd  0.002  0.006  best  0.842  0.543
+  XY/ces T=1000 dt=1                       n=3
+      mean   0.870  0.832  0.465  0.771   (     F      h      c      b)
+      sd     0.016  0.002  0.006  0.001
+      best   0.886  0.833  0.468  0.772   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.874  0.605  sd  0.002  0.004  best  0.874  0.605
+  XY/ces T=2000 dt=1                       n=3
+      mean   0.906  0.872  0.573  0.831   (     F      h      c      b)
+      sd     0.015  0.026  0.013  0.030
+      best   0.916  0.889  0.587  0.852   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.900  0.681  sd  0.016  0.021  best  0.911  0.701
+  XY/ces T=2000 dt=20                      n=3
+      mean   0.882  0.781  0.479  0.658   (     F      h      c      b)
+      sd     0.005  0.004  0.003  0.005
+      best   0.885  0.780  0.483  0.651   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.863  0.600  sd  0.002  0.001  best  0.861  0.602
+  XY/ces T=5000 dt=1                       n=3
+      mean   0.933  0.929  0.708  0.906   (     F      h      c      b)
+      sd     0.010  0.003  0.009  0.005
+      best   0.943  0.934  0.721  0.913   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.945  0.787  sd  0.001  0.005  best  0.947  0.794
+  XY/ces T=10000 dt=20                     n=3
+      mean   0.937  0.878  0.690  0.821   (     F      h      c      b)
+      sd     0.007  0.013  0.030  0.020
+      best   0.945  0.892  0.711  0.840   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.931  0.768  sd  0.004  0.024  best  0.933  0.783
+  Y/moments T=200 dt=1                     n=3
+      mean   0.254  0.737  0.342  0.438   (     F      h      c      b)
+      sd     0.012  0.004  0.020  0.003
+      best   0.267  0.733  0.370  0.434   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.698  0.344  sd  0.006  0.016  best  0.701  0.366
+  Y/temporal T=200 dt=1                    n=3
+      mean   0.589  0.929  0.884  0.786   (     F      h      c      b)
+      sd     0.044  0.010  0.021  0.022
+      best   0.596  0.931  0.904  0.794   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.956  0.921  sd  0.005  0.014  best  0.960  0.934
+  Y/temporal T=200 dt=5                    n=3
+      mean   0.519  0.918  0.781  0.742   (     F      h      c      b)
+      sd     0.061  0.007  0.036  0.017
+      best   0.599  0.924  0.800  0.762   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.925  0.834  sd  0.011  0.032  best  0.931  0.855
+  Y/temporal T=200 dt=20                   n=3
+      mean   0.384  0.840  0.226  0.449   (     F      h      c      b)
+      sd     0.057  0.003  0.011  0.021
+      best   0.444  0.843  0.230  0.466   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.748  0.300  sd  0.005  0.025  best  0.753  0.322
+  Y/temporal T=2000 dt=20                  n=3
+      mean   0.829  0.966  0.795  0.901   (     F      h      c      b)
+      sd     0.010  0.002  0.022  0.002
+      best   0.843  0.965  0.826  0.902   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.943  0.838  sd  0.005  0.016  best  0.949  0.861
+  Y/temporal_last T=200 dt=1               n=3
+      mean   0.586  0.937  0.884  0.779   (     F      h      c      b)
+      sd     0.066  0.005  0.003  0.009
+      best   0.638  0.941  0.887  0.780   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.961  0.919  sd  0.004  0.002  best  0.965  0.918
+  Y/temporal_last T=2000 dt=20             n=3
+      mean   0.710  0.963  0.359  0.900   (     F      h      c      b)
+      sd     0.010  0.002  0.007  0.004
+      best   0.718  0.967  0.353  0.904   <- lowest validation NLL
+      composites (hc/b, cb)  mean  0.862  0.502  sd  0.005  0.004  best  0.864  0.501
+
+
+===== pooled vs last-state encoder =====
+  (positive = pooling better; both means, same configuration)
+  canonical2 -   T=5      dt=1    diff  0.051  0.066  0.203     .     .     .  
+  canonical2 -   T=50     dt=1    diff -0.025 -0.090 -0.060     .     .     .  
+  canonical2 -   T=200    dt=1    diff -0.020 -0.095 -0.328     .     .     .  
+  canonical2 -   T=1000   dt=20   diff  0.006  0.298  0.445     .     .     .  
+  canonical2 -   T=10000  dt=20   diff  0.088  0.331  0.516   REAL    .   REAL 
+  canonical -   T=1000   dt=20   diff -0.017  0.586 -0.308     .   REAL    .  
+  paper     -   T=5      dt=1    diff -0.624 -0.618 -0.229     .     .     .  
+  paper     -   T=50     dt=1    diff  0.225  0.779  0.391     .   REAL    .  
+  paper     -   T=200    dt=1    diff  0.115  0.704  0.774     .   REAL  REAL 
+  paper     -   T=1000   dt=20   diff -0.101  0.546 -0.005   REAL    .     .  
+  paper     -   T=10000  dt=20   diff -0.047  0.586 -0.019     .   REAL    .  
+  100mtu    U   T=200    dt=1    diff -0.155 -0.065 -0.119 -0.042   REAL    .     .     .  
+  100mtu    X   T=200    dt=1    diff  0.092  0.008  0.013 -0.019     .     .     .     .  
+  100mtu    X   T=2000   dt=20   diff  0.004 -0.012  0.007 -0.001     .   REAL    .     .  
+  100mtu    X   T=10000  dt=20   diff  0.005  0.012  0.007  0.024     .   REAL    .   REAL 
+  100mtu    XU  T=200    dt=1    diff -0.024  0.005  0.043  0.044     .     .     .     .  
+  100mtu    XU  T=2000   dt=20   diff -0.002  0.073  0.170  0.092     .   REAL  REAL  REAL 
+  100mtu    XU  T=10000  dt=20   diff  0.001  0.057  0.131  0.067     .     .     .   REAL 
+  100mtu    Y   T=200    dt=1    diff  0.002 -0.008  0.000  0.007     .     .     .     .  
+  100mtu    Y   T=2000   dt=20   diff  0.119  0.003  0.436  0.002   REAL    .   REAL    .  
+
+
+===== capacity check: trajectory vs its own summaries =====
+  A trajectory contains the summaries computed from it, so a deficit
+  here is an estimator failure and cannot be a statement about data.
+  DEFICIT -/temporal vs moments  T=5 dt=1   diff -0.129 -0.463 -0.242
+  DEFICIT -/temporal_last vs moments  T=5 dt=1   diff -0.319 -0.670 -0.860
+  DEFICIT -/temporal_last vs moments  T=1000 dt=20   diff -0.010 -0.520  0.006
+  DEFICIT -/temporal_last vs ces  T=1000 dt=20   diff -0.008 -0.445  0.005
+  DEFICIT -/temporal_last vs mean  T=10000 dt=20   diff -0.015 -0.034 -0.127
+  DEFICIT -/temporal_last vs ces  T=10000 dt=20   diff -0.059 -0.887 -1.091
+  DEFICIT -/temporal vs moments  T=5 dt=1   diff -0.387 -0.803 -0.462
+  DEFICIT -/temporal vs moments  T=200 dt=1   diff -0.065  0.086  0.015
+  DEFICIT -/temporal_last vs moments  T=5 dt=1   diff -0.079 -0.654 -0.376
+  DEFICIT -/temporal_last vs moments  T=50 dt=1   diff  0.072 -0.655  0.103
+  DEFICIT -/temporal_last vs moments  T=200 dt=1   diff -0.037 -0.596 -0.705
+  DEFICIT -/temporal_last vs moments  T=10000 dt=20   diff  0.060 -0.542  0.038
+  DEFICIT -/temporal_last vs ces  T=10000 dt=20   diff  0.065 -0.455  0.043
+  13 deficits above 0.05
+
+
+===== configurations with large seed spread =====
+  Anything here is not quotable at the precision a single run implies.
+  sd 25656986895634095144960.000  canonical2 -   ces            T=50     dt=1
+  sd 0.216  canonical2 -   hybrid         T=1000   dt=20
+  sd 63967701673313120026624.000  canonical2 -   moments        T=10000  dt=20
+  sd 0.295  canonical2 -   temporal       T=5      dt=1
+  sd 0.507  canonical2 -   temporal       T=50     dt=1
+  sd 0.474  canonical2 -   temporal       T=200    dt=1
+  sd 0.134  canonical2 -   temporal       T=200    dt=1
+  sd 0.248  canonical2 -   temporal       T=200    dt=5
+  sd 0.455  canonical2 -   temporal       T=200    dt=20
+  sd 0.455  canonical2 -   temporal       T=1000   dt=20
+  sd 0.461  canonical2 -   temporal       T=10000  dt=20
+  sd 0.443  canonical2 -   temporal_last  T=50     dt=1
+  sd 0.447  canonical2 -   temporal_last  T=200    dt=1
+  sd 0.434  canonical2 -   temporal_last  T=1000   dt=20
+  sd 0.442  canonical -   temporal       T=1000   dt=20
+  sd 0.278  paper     -   ces            T=1000   dt=20
+  sd 0.103  paper     -   hybrid         T=1000   dt=20
+  sd 0.111  paper     -   hybrid         T=10000  dt=20
+  sd 0.142  paper     -   mean           T=10000  dt=20
+  sd 0.328  paper     -   moments        T=5      dt=1
+  sd 0.187  paper     -   moments        T=50     dt=1
+  sd 0.263  paper     -   moments        T=200    dt=1
+  sd 0.218  paper     -   moments        T=1000   dt=20
+  sd 0.381  paper     -   moments        T=1000   dt=20
+  sd 0.372  paper     -   moments        T=1000   dt=20
+  sd 0.891  paper     -   temporal       T=5      dt=1
+  sd 0.223  paper     -   temporal       T=200    dt=1
+  sd 0.282  paper     -   temporal       T=200    dt=1
+  sd 0.462  paper     -   temporal       T=200    dt=5
+  sd 1.656  paper     -   temporal       T=200    dt=20
+  sd 0.482  paper     -   temporal       T=1000   dt=20
+  sd 0.197  paper     -   temporal       T=10000  dt=20
+  sd 1.009  paper     -   temporal_last  T=5      dt=1
+  sd 0.396  paper     -   temporal_last  T=50     dt=1
+  sd 0.240  paper     -   temporal_last  T=200    dt=1
+  sd 0.129  paper     -   temporal_last  T=1000   dt=20
+  sd 0.101  100mtu    U   temporal       T=200    dt=1
+  sd 0.174  100mtu    X   temporal_last  T=200    dt=1
+  sd 0.175  100mtu    XU  temporal       T=10000  dt=20
+  sd 0.136  100mtu    XU  temporal_last  T=200    dt=1

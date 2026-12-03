@@ -1,0 +1,55 @@
+{
+  "system": "L63",
+  "regime": "canonical_chaotic",
+  "prior": {
+    "weights": [
+      1.0
+    ],
+    "means": [
+      [
+        28.0,
+        10.0,
+        2.6666666666666665
+      ]
+    ],
+    "sds": [
+      [
+        3.0,
+        1.5,
+        0.35
+      ]
+    ],
+    "lo": [
+      26.0,
+      8.0,
+      2.0
+    ],
+    "hi": [
+      36.0,
+      14.0,
+      3.0
+    ]
+  },
+  "chaos_filter": {
+    "min_lambda1_per_mtu": 0.05,
+    "lambda1_file": "lambda1.npy"
+  },
+  "prior_sampling": "rejection-truncated mixture (not clipped)",
+  "param_order": [
+    "rho",
+    "sigma",
+    "beta"
+  ],
+  "dt_integration_mtu": 0.002,
+  "spinup_mtu": 10.0,
+  "window_mtu": 100.0,
+  "store_every_integration_steps": 5,
+  "stored_step_mtu": 0.01,
+  "manuscript_dt1_mtu": 0.01,
+  "stored_step_in_manuscript_dt_units": 1.0,
+  "n_samples_per_trajectory": 10000,
+  "n_theta": 1024,
+  "n_rep": 50,
+  "seed": 20260819,
+  "note": "Stored step equals the manuscript's Delta t = 1 (0.01 MTU). Manuscript Delta t = k is every k-th stored sample."
+}

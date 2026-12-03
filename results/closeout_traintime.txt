@@ -1,0 +1,119 @@
+configuration                                              train min (mean over seeds)   infer s/obs
+  l63_canonical2_100mtu -/ces T=50 dt=1                                            1.8        0.0148
+  l63_canonical2_100mtu -/ces T=100 dt=1                                           1.3        0.0143
+  l63_canonical2_100mtu -/ces T=500 dt=1                                           1.5        0.0149
+  l63_canonical2_100mtu -/ces T=1000 dt=1                                          1.4        0.0154
+  l63_canonical2_100mtu -/ces T=1000 dt=20                                         0.9        0.0153
+  l63_canonical2_100mtu -/ces T=10000 dt=20                                        0.8        0.0141
+  l63_canonical2_100mtu -/chunked T=10000 dt=20                                    3.6        0.0363
+  l63_canonical2_100mtu -/hybrid T=1000 dt=20                                      5.5        0.0344
+  l63_canonical2_100mtu -/hybrid T=1000 dt=20 noise=0.05 ns                         3.5        0.0325
+  l63_canonical2_100mtu -/hybrid T=1000 dt=20 noise=0.2 ns                         5.5        0.0335
+  l63_canonical2_100mtu -/hybrid T=10000 dt=20                                    18.1        0.0367
+  l63_canonical2_100mtu -/mean T=200 dt=1                                          0.7        0.0142
+  l63_canonical2_100mtu -/mean T=1000 dt=20                                        0.9        0.0132
+  l63_canonical2_100mtu -/mean T=10000 dt=20                                       0.5        0.0141
+  l63_canonical2_100mtu -/moments T=5 dt=1                                         2.5        0.0168
+  l63_canonical2_100mtu -/moments T=50 dt=1                                        1.6        0.0144
+  l63_canonical2_100mtu -/moments T=200 dt=1                                       2.0        0.0130
+  l63_canonical2_100mtu -/moments T=1000 dt=20                                     1.1        0.0158
+  l63_canonical2_100mtu -/moments T=1000 dt=20 noise=0.05                          1.9        0.0142
+  l63_canonical2_100mtu -/moments T=1000 dt=20 noise=0.05 ns                         1.1        0.0147
+  l63_canonical2_100mtu -/moments T=1000 dt=20 noise=0.2                           1.2        0.0152
+  l63_canonical2_100mtu -/moments T=1000 dt=20 noise=0.2 ns                         1.2        0.0142
+  l63_canonical2_100mtu -/moments T=10000 dt=20                                    1.1        0.0155
+  l63_canonical2_100mtu -/temporal T=5 dt=1                                        2.9        0.0355
+  l63_canonical2_100mtu -/temporal T=50 dt=1                                       4.1        0.0381
+  l63_canonical2_100mtu -/temporal T=200 dt=1                                     11.9        0.0420
+  l63_canonical2_100mtu -/temporal T=200 dt=1 noise=0.05                           7.1        0.0357
+  l63_canonical2_100mtu -/temporal T=200 dt=1 noise=0.2                            6.3        0.0365
+  l63_canonical2_100mtu -/temporal T=200 dt=5                                      2.8        0.0361
+  l63_canonical2_100mtu -/temporal T=200 dt=20                                     1.5        0.0352
+  l63_canonical2_100mtu -/temporal T=200 dt=50                                     2.7        0.0334
+  l63_canonical2_100mtu -/temporal T=200 dt=50 noise=0.05                          2.9        0.0360
+  l63_canonical2_100mtu -/temporal T=200 dt=50 noise=0.2                           1.7        0.0356
+  l63_canonical2_100mtu -/temporal T=1000 dt=20                                    5.0        0.0335
+  l63_canonical2_100mtu -/temporal T=10000 dt=20                                  26.0        0.0369
+  l63_canonical2_100mtu -/temporal_last T=5 dt=1                                   1.6        0.0167
+  l63_canonical2_100mtu -/temporal_last T=50 dt=1                                  3.9        0.0178
+  l63_canonical2_100mtu -/temporal_last T=200 dt=1                                 9.3        0.0181
+  l63_canonical2_100mtu -/temporal_last T=1000 dt=20                               2.2        0.0177
+  l63_canonical2_100mtu -/temporal_last T=10000 dt=20                              8.6        0.0197
+  l63_canonical_100mtu -/ces T=1000 dt=1                                           1.2        0.0153
+  l63_canonical_100mtu -/temporal T=1000 dt=20                                     4.1        0.0340
+  l63_canonical_100mtu -/temporal_last T=1000 dt=20                                2.4        0.0177
+  l63_paper_100mtu -/ces T=1000 dt=20                                              0.7        0.0157
+  l63_paper_100mtu -/ces T=10000 dt=20                                             1.4        0.0157
+  l63_paper_100mtu -/chunked T=10000 dt=20                                         3.6        0.0354
+  l63_paper_100mtu -/hybrid T=1000 dt=20                                           2.7        0.0353
+  l63_paper_100mtu -/hybrid T=10000 dt=20                                         27.7        0.0338
+  l63_paper_100mtu -/mean T=200 dt=1                                               1.3        0.0142
+  l63_paper_100mtu -/mean T=1000 dt=20                                             1.1        0.0156
+  l63_paper_100mtu -/mean T=10000 dt=20                                            0.7        0.0152
+  l63_paper_100mtu -/moments T=5 dt=1                                              1.2        0.0137
+  l63_paper_100mtu -/moments T=50 dt=1                                             1.2        0.0145
+  l63_paper_100mtu -/moments T=200 dt=1                                            0.7        0.0132
+  l63_paper_100mtu -/moments T=500 dt=1                                            1.9        0.0151
+  l63_paper_100mtu -/moments T=1000 dt=20                                          0.7        0.0152
+  l63_paper_100mtu -/moments T=1000 dt=20 noise=0.05                               1.3        0.0148
+  l63_paper_100mtu -/moments T=1000 dt=20 noise=0.2                                1.0        0.0144
+  l63_paper_100mtu -/moments T=10000 dt=20                                         1.1        0.0149
+  l63_paper_100mtu -/temporal T=5 dt=1                                             1.3        0.0343
+  l63_paper_100mtu -/temporal T=50 dt=1                                            4.7        0.0332
+  l63_paper_100mtu -/temporal T=200 dt=1                                           9.9        0.0334
+  l63_paper_100mtu -/temporal T=200 dt=1 noise=0.05                               12.7        0.0344
+  l63_paper_100mtu -/temporal T=200 dt=1 noise=0.2                                15.7        0.0325
+  l63_paper_100mtu -/temporal T=200 dt=5                                           2.8        0.0346
+  l63_paper_100mtu -/temporal T=200 dt=20                                          1.2        0.0350
+  l63_paper_100mtu -/temporal T=200 dt=50                                          2.3        0.0336
+  l63_paper_100mtu -/temporal T=1000 dt=20                                         4.2        0.0335
+  l63_paper_100mtu -/temporal T=10000 dt=20                                       27.4        0.0370
+  l63_paper_100mtu -/temporal_last T=5 dt=1                                        1.4        0.0166
+  l63_paper_100mtu -/temporal_last T=50 dt=1                                       2.6        0.0176
+  l63_paper_100mtu -/temporal_last T=200 dt=1                                      4.5        0.0166
+  l63_paper_100mtu -/temporal_last T=1000 dt=20                                    2.6        0.0173
+  l63_paper_100mtu -/temporal_last T=10000 dt=20                                  26.2        0.0175
+  l96_100mtu U/temporal T=200 dt=1                                                 9.8        0.0472
+  l96_100mtu U/temporal_last T=200 dt=1                                           12.4        0.0228
+  l96_100mtu X/chunked T=2000 dt=20                                                5.3        0.7014
+  l96_100mtu X/hybrid T=10000 dt=20                                               37.5        1.0375
+  l96_100mtu X/mean T=1000 dt=1                                                    1.0        0.0371
+  l96_100mtu X/mean T=10000 dt=20                                                  1.6        0.0735
+  l96_100mtu X/moments T=200 dt=1                                                  1.4        0.0513
+  l96_100mtu X/moments T=10000 dt=20                                               1.2        0.0718
+  l96_100mtu X/temporal T=200 dt=1                                                 9.3        0.0450
+  l96_100mtu X/temporal T=200 dt=1 noise=0.05                                     15.2        0.7082
+  l96_100mtu X/temporal T=200 dt=1 noise=0.2                                      25.6        1.0363
+  l96_100mtu X/temporal T=200 dt=5                                                 7.6        1.0411
+  l96_100mtu X/temporal T=200 dt=20                                                8.1        0.7119
+  l96_100mtu X/temporal T=2000 dt=20                                               7.1        0.0453
+  l96_100mtu X/temporal T=10000 dt=20                                             18.7        0.0448
+  l96_100mtu X/temporal_last T=200 dt=1                                            9.2        0.0233
+  l96_100mtu X/temporal_last T=2000 dt=20                                          4.3        0.0236
+  l96_100mtu X/temporal_last T=10000 dt=20                                        17.9        0.0226
+  l96_100mtu XU/temporal T=200 dt=1                                               15.6        0.0458
+  l96_100mtu XU/temporal T=200 dt=1 noise=0.05                                    16.4        0.0457
+  l96_100mtu XU/temporal T=200 dt=1 noise=0.2                                     15.9        0.0483
+  l96_100mtu XU/temporal T=200 dt=5                                                5.7        0.0448
+  l96_100mtu XU/temporal T=200 dt=20                                               2.7        0.0453
+  l96_100mtu XU/temporal T=2000 dt=20                                              7.8        0.0454
+  l96_100mtu XU/temporal T=10000 dt=20                                            16.7        0.0483
+  l96_100mtu XU/temporal_last T=200 dt=1                                          16.7        0.0226
+  l96_100mtu XU/temporal_last T=2000 dt=20                                         5.7        0.0236
+  l96_100mtu XU/temporal_last T=10000 dt=20                                       16.4        0.0227
+  l96_100mtu XY/ces T=200 dt=1                                                     1.0        0.0216
+  l96_100mtu XY/ces T=500 dt=1                                                     1.3        0.0199
+  l96_100mtu XY/ces T=1000 dt=1                                                    1.0        0.0212
+  l96_100mtu XY/ces T=2000 dt=1                                                    1.1        0.0219
+  l96_100mtu XY/ces T=2000 dt=20                                                   1.7        0.0772
+  l96_100mtu XY/ces T=5000 dt=1                                                    1.0        0.0184
+  l96_100mtu XY/ces T=10000 dt=20                                                  2.0        0.0817
+  l96_100mtu Y/moments T=200 dt=1                                                  1.2        0.0952
+  l96_100mtu Y/temporal T=200 dt=1                                                12.2        0.0462
+  l96_100mtu Y/temporal T=200 dt=5                                                 5.7        1.0082
+  l96_100mtu Y/temporal T=200 dt=20                                                2.8        0.3684
+  l96_100mtu Y/temporal T=2000 dt=20                                              10.7        0.0438
+  l96_100mtu Y/temporal_last T=200 dt=1                                           10.4        0.0227
+  l96_100mtu Y/temporal_last T=2000 dt=20                                          5.3        0.0229
+
+total training time over all completed runs: 35.3 hours (4 CPU threads each, so about 141 core-hours)
