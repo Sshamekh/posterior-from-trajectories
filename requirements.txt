@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+pandas
+torch==2.9.1
+nflows==0.14
+emcee==3.1.6
+corner==2.2.3
