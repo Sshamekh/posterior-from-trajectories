@@ -1,0 +1,31 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_cesx
+#PBS -o /glade/work/sshamekh/param-estim/logs/cesx^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/cesx^array_index^.err
+#PBS -l walltime=6:00:00
+#PBS -l select=1:ncpus=4:mem=64GB
+#PBS -J 0-1
+
+# 0: Lorenz-96 at 20 MTU, filling the window sweep between the 2 and 100 MTU
+#    elements of jobs/ces.pbs.
+# 1: the last-iteration-design ablation, CES's own prescription, on the cheap
+#    canonical Lorenz-63 element.  The driver defaults to the full-trajectory
+#    design because a conjugate check showed the last-iteration design leaking
+#    posterior mass toward the prior; this run measures that cost on the real
+#    system so the letter can report it rather than assert it.  --variant keeps
+#    it out of the main run's files and report groups.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4
+cd $CODE_DIR/cluster
+
+case $PBS_ARRAY_INDEX in
+  0) ARGS="--system L96 --dataset l96_100mtu --window 2000 --dt 20" ;;
+  1) ARGS="--system L63 --dataset l63_canonical_100mtu --window 1000 --dt 1 --design last --variant lastdesign" ;;
+  *) echo "unknown array index $PBS_ARRAY_INDEX"; exit 1 ;;
+esac
+
+echo "=== $ARGS ==="
+python ces_run.py $ARGS --n-truth 8 --data-dir $DATA_DIR --run-dir $RUN_DIR
+echo "-> when both elements finish:  ./submit_all.sh cespair"

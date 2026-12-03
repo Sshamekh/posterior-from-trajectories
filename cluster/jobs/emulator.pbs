@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_emul
+#PBS -o /glade/work/sshamekh/param-estim/logs/emulator.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/emulator.err
+#PBS -l walltime=12:00:00
+#PBS -l select=1:ncpus=8:mem=64GB
+
+# Baseline one (prior-design emulator plus MCMC, amortized scoring) on the
+# chaos-filtered canonical set, at the four windows of the early Lorenz-63
+# tables.  Many independent MCMC runs, one thread each, spread over a pool.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_single
+cd $CODE_DIR/cluster
+
+python emulator_baseline.py --dataset l63_canonical2_100mtu --windows 50 100 500 1000 \
+       --dt 1 --n-sub 10 --workers 8 --data-dir $DATA_DIR --run-dir $RUN_DIR

@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_val20
+#PBS -o /glade/work/sshamekh/param-estim/logs/val_^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/val_^array_index^.err
+#PBS -l walltime=12:00:00
+#PBS -l select=1:ncpus=4:mem=128GB
+#PBS -J 0-19
+
+# The twenty validation runs.  Indices come from `manifest.py --stage validate`,
+# which is a fixed, hand-picked subset chosen to touch every code path once
+# rather than to produce publishable numbers.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4                 # one PyTorch process, all cores
+cd $CODE_DIR/cluster
+
+IDX=$(python manifest.py --stage validate --index-at $PBS_ARRAY_INDEX)
+echo "array element $PBS_ARRAY_INDEX -> manifest index $IDX"
+python train_one.py --index $IDX --data-dir $DATA_DIR --run-dir $RUN_DIR \
+    --epochs 300 --device cpu --threads 4

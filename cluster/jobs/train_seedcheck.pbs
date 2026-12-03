@@ -1,0 +1,20 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_seed
+#PBS -o /glade/work/sshamekh/param-estim/logs/seed_^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/seed_^array_index^.err
+#PBS -l walltime=12:00:00
+#PBS -l select=1:ncpus=4:mem=128GB
+#PBS -J 0-23
+
+# Four configurations x two encoders x three seeds.  Paired within seed, so the
+# encoder effect is measured rather than confounded with run-to-run spread.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4
+cd $CODE_DIR/cluster
+
+IDX=$(python manifest.py --stage seedcheck --index-at $PBS_ARRAY_INDEX)
+echo "array element $PBS_ARRAY_INDEX -> manifest index $IDX"
+python train_one.py --index $IDX --data-dir $DATA_DIR --run-dir $RUN_DIR \
+    --epochs 300 --device cpu --threads 4

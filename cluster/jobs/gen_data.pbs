@@ -1,0 +1,24 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_gendata
+#PBS -o /glade/work/sshamekh/param-estim/logs/gen_data.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/gen_data.err
+#PBS -l walltime=08:00:00
+#PBS -l select=1:ncpus=4:mem=128GB
+
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_single                 # many worker processes, one thread each
+cd $CODE_DIR/cluster
+
+# L96 is the expensive one: 51200 trajectories x 110 MTU.  Batched RK4 needs
+# about 10 core-hours; the per-trajectory solve_ivp loop in the original
+# generator would need roughly 700.
+python gen_l96.py --out $DATA_DIR/l96_100mtu --workers 4
+
+# Both L63 regimes.  "paper" carries every completed result; "canonical" exists
+# only so the CES comparison can run on the footing that method assumes.
+python gen_l63.py --regime paper     --out $DATA_DIR/l63_paper_100mtu     --workers 4
+python gen_l63.py --regime canonical --out $DATA_DIR/l63_canonical_100mtu --workers 4
+
+echo "=== generated ==="; du -sh $DATA_DIR/*

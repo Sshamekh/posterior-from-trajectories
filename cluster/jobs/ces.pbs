@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_ces
+#PBS -o /glade/work/sshamekh/param-estim/logs/ces^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/ces^array_index^.err
+#PBS -l walltime=12:00:00
+#PBS -l select=1:ncpus=4:mem=64GB
+#PBS -J 0-3
+
+# One array element per (system, dataset, window).  Split rather than run in
+# sequence because the four differ in cost by more than an order of magnitude:
+# the 100 MTU Lorenz-96 element is about 3 core-hours of forward model for eight
+# observations, the Lorenz-63 elements are minutes.  Chaining them behind one
+# walltime would put the cheap results behind the expensive one for no reason.
+#
+# Cost per observation: EKS is 2000 true-model integrations (~22 min for the
+# 100 MTU Lorenz-96 window, seconds-to-minutes elsewhere), then ~10 min of GP
+# fitting on the ~500-point design and ~10 min of MCMC over it.  The 2000
+# integrations are the price of doing the stage the method is named after, and
+# also the number the amortization argument is against.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4          # one process doing batched array work, not a pool
+cd $CODE_DIR/cluster
+
+case $PBS_ARRAY_INDEX in
+  0) ARGS="--system L96 --dataset l96_100mtu           --window 200   --dt 1"  ;;
+  1) ARGS="--system L96 --dataset l96_100mtu           --window 10000 --dt 20" ;;
+  2) ARGS="--system L63 --dataset l63_canonical_100mtu --window 1000  --dt 1"  ;;
+  3) ARGS="--system L63 --dataset l63_paper_100mtu     --window 1000  --dt 20" ;;
+  *) echo "unknown array index $PBS_ARRAY_INDEX"; exit 1 ;;
+esac
+
+echo "=== $ARGS ==="
+python ces_run.py $ARGS --n-truth 8 \
+       --data-dir $DATA_DIR --run-dir $RUN_DIR
+
+echo "-> when ALL four elements finish:  ./submit_all.sh cespair"

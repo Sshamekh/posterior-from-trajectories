@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_ces_c2
+#PBS -o /glade/work/sshamekh/param-estim/logs/cesc2^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/cesc2^array_index^.err
+#PBS -l walltime=6:00:00
+#PBS -l select=1:ncpus=4:mem=64GB
+#PBS -J 0-1
+
+# Full CES protocol and its design ablation on the chaos-filtered canonical set.
+# Replaces the canonical elements of jobs/ces.pbs and jobs/ces_extra.pbs, whose
+# prior contained non-chaotic parameter values (one of eight truths).
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4
+cd $CODE_DIR/cluster
+
+case $PBS_ARRAY_INDEX in
+  0) ARGS="--system L63 --dataset l63_canonical2_100mtu --window 1000 --dt 1" ;;
+  1) ARGS="--system L63 --dataset l63_canonical2_100mtu --window 1000 --dt 1 --design last --variant lastdesign" ;;
+  *) echo "unknown array index $PBS_ARRAY_INDEX"; exit 1 ;;
+esac
+echo "=== $ARGS ==="
+python ces_run.py $ARGS --n-truth 8 --data-dir $DATA_DIR --run-dir $RUN_DIR
+echo "-> when both finish and the flows are trained:  ./submit_all.sh cespair"

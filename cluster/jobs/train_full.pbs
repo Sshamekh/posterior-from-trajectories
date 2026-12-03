@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_train
+#PBS -o /glade/work/sshamekh/param-estim/logs/train_^array_index^.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/train_^array_index^.err
+#PBS -l walltime=12:00:00
+#PBS -l select=1:ncpus=4:mem=128GB
+#PBS -J 0-201
+
+# Elements are idempotent: a run whose json already exists returns immediately,
+# so the array can be resubmitted after a partial failure or a walltime kill
+# without redoing completed work.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_all 4
+cd $CODE_DIR/cluster
+
+python train_one.py --index $PBS_ARRAY_INDEX --data-dir $DATA_DIR \
+    --run-dir $RUN_DIR --epochs 300 --device cpu --threads 4

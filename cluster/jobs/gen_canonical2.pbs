@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -A UCLB0017
+#PBS -q main
+#PBS -N pe_gen_c2
+#PBS -o /glade/work/sshamekh/param-estim/logs/gen_canonical2.log
+#PBS -e /glade/work/sshamekh/param-estim/logs/gen_canonical2.err
+#PBS -l walltime=4:00:00
+#PBS -l select=1:ncpus=32:mem=64GB
+
+# Second canonical Lorenz-63 dataset on the chaos-filtered prior.  The first
+# canonical set's prior box held 12% non-chaotic parameter values; this one
+# tightens the box and rejects the remainder by a numerical Lyapunov exponent.
+# Every run tag uses the new dataset name, so nothing from the first set is
+# overwritten and the two remain distinguishable.
+source /glade/work/sshamekh/param-estim/cluster/config.sh
+pe_threads_single
+cd $CODE_DIR/cluster
+
+python gen_l63.py --regime canonical_chaotic --out $DATA_DIR/l63_canonical2_100mtu --workers 28
+python lyapunov_check.py --dataset $DATA_DIR/l63_canonical2_100mtu --out $RUN_DIR/lyapunov_l63_canonical2.npz
+echo "-> then: ./submit_all.sh full   (picks up only the new runs)"

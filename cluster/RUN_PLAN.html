@@ -1,0 +1,392 @@
+<title>Param-Estim Run Plan</title>
+<style>
+  :root {
+    --ground:      #F7F8F9;
+    --surface:     #FFFFFF;
+    --surface-alt: #EFF2F3;
+    --ink:         #16202A;
+    --ink-mid:     #43535F;
+    --ink-mute:    #6B7C88;
+    --rule:        #D8DEE2;
+    --rule-soft:   #E7EBEE;
+    --accent:      #1F6F73;
+    --accent-soft: #DCEAEA;
+    --warn:        #A85832;
+    --warn-soft:   #F2E4DC;
+    --ok:          #2F6B4F;
+    --ok-soft:     #DEEBE3;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:      #12161A;
+      --surface:     #1A1F25;
+      --surface-alt: #222931;
+      --ink:         #E4E9EE;
+      --ink-mid:     #AEBBC5;
+      --ink-mute:    #8494A0;
+      --rule:        #2E3841;
+      --rule-soft:   #262E36;
+      --accent:      #56B6BB;
+      --accent-soft: #1C3A3C;
+      --warn:        #D08659;
+      --warn-soft:   #3A2A20;
+      --ok:          #6FBE95;
+      --ok-soft:     #1E3329;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:      #12161A;
+    --surface:     #1A1F25;
+    --surface-alt: #222931;
+    --ink:         #E4E9EE;
+    --ink-mid:     #AEBBC5;
+    --ink-mute:    #8494A0;
+    --rule:        #2E3841;
+    --rule-soft:   #262E36;
+    --accent:      #56B6BB;
+    --accent-soft: #1C3A3C;
+    --warn:        #D08659;
+    --warn-soft:   #3A2A20;
+    --ok:          #6FBE95;
+    --ok-soft:     #1E3329;
+  }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.62;
+    margin: 0;
+    padding: 0 20px 96px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 940px; margin: 0 auto; }
+  .col  { max-width: 68ch; }
+
+  /* ---- masthead ---- */
+  header.masthead {
+    display: flex; flex-direction: column; gap: 14px;
+    padding: 52px 0 26px; border-bottom: 2px solid var(--ink);
+  }
+  .eyebrow {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  h1 {
+    font-family: var(--serif); font-weight: 600; font-size: 40px;
+    line-height: 1.12; letter-spacing: -.012em; margin: 0; text-wrap: balance;
+  }
+  .standfirst { font-size: 17.5px; color: var(--ink-mid); max-width: 62ch; margin: 0; }
+
+  .facts {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px; background: var(--rule); border: 1px solid var(--rule);
+    margin: 28px 0 0;
+  }
+  .fact { background: var(--surface); padding: 13px 16px; }
+  .fact dt {
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--ink-mute); margin: 0 0 3px;
+  }
+  .fact dd {
+    margin: 0; font-family: var(--serif); font-size: 21px;
+    font-variant-numeric: tabular-nums; color: var(--ink);
+  }
+  .fact dd span { font-size: 13px; font-family: var(--sans); color: var(--ink-mute); }
+
+  /* ---- sections ---- */
+  section { margin: 54px 0 0; }
+  h2 {
+    font-family: var(--serif); font-size: 27px; font-weight: 600;
+    letter-spacing: -.008em; margin: 0 0 6px; text-wrap: balance;
+  }
+  h3 {
+    font-family: var(--sans); font-size: 15px; font-weight: 650;
+    letter-spacing: .01em; margin: 30px 0 8px;
+  }
+  p { margin: 0 0 14px; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px;
+  }
+
+  .stage-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .stage-num {
+    font-family: var(--mono); font-size: 12px; letter-spacing: .1em;
+    color: var(--ink-mute); border: 1px solid var(--rule);
+    padding: 2px 8px; white-space: nowrap;
+  }
+  .chip {
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em;
+    text-transform: uppercase; padding: 3px 9px; white-space: nowrap;
+  }
+  .chip.ready { background: var(--ok-soft);     color: var(--ok);     }
+  .chip.next  { background: var(--accent-soft); color: var(--accent); }
+  .chip.held  { background: var(--warn-soft);   color: var(--warn);   }
+
+  /* ---- tables ---- */
+  .scroll { overflow-x: auto; margin: 16px 0 6px; border: 1px solid var(--rule); }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  th, td {
+    text-align: left; padding: 8px 12px;
+    border-bottom: 1px solid var(--rule-soft); vertical-align: top;
+  }
+  thead th {
+    background: var(--surface-alt); font-family: var(--mono); font-weight: 500;
+    font-size: 10.5px; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--ink-mid); border-bottom: 1px solid var(--rule); white-space: nowrap;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--surface-alt) 45%, transparent); }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  code, .tag {
+    font-family: var(--mono); font-size: 12.3px;
+    background: var(--surface-alt); padding: 1px 5px; border-radius: 2px;
+    white-space: nowrap;
+  }
+  td .tag { background: none; padding: 0; color: var(--ink); }
+
+  .note {
+    border-left: 3px solid var(--accent); background: var(--surface);
+    padding: 13px 18px; margin: 18px 0; font-size: 14.5px; color: var(--ink-mid);
+  }
+  .note strong { color: var(--ink); }
+  .note.caution { border-left-color: var(--warn); }
+
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 0 0 7px; }
+  .lede { font-size: 17px; color: var(--ink-mid); }
+  hr { border: none; border-top: 1px solid var(--rule); margin: 46px 0; }
+  footer { margin-top: 54px; padding-top: 20px; border-top: 1px solid var(--rule);
+           font-size: 13.5px; color: var(--ink-mute); }
+</style>
+
+<div class="wrap">
+
+<header class="masthead">
+  <div class="eyebrow">EQ12730 · revision · NCAR Derecho + Casper</div>
+  <h1>Param-Estim Run Plan</h1>
+  <p class="standfirst">Everything still to be run for the revision, staged so that twenty
+  validation runs prove the design before the full array is committed.</p>
+</header>
+
+<dl class="facts">
+  <div class="fact"><dt>Validation runs</dt><dd>20</dd></div>
+  <div class="fact"><dt>Full set</dt><dd>~146</dd></div>
+  <div class="fact"><dt>Data generated</dt><dd>307 <span>GB</span></dd></div>
+  <div class="fact"><dt>CES truths</dt><dd>18</dd></div>
+</dl>
+
+<section class="col">
+  <h2>Why stage it</h2>
+  <p class="lede">A loader bug discovered across 146 array elements costs a day. Discovered
+  across 20, it costs an hour. The twenty are chosen to touch every code path exactly
+  once — both systems, both L63 regimes, every observable, every feature type, noise,
+  and both capacity controls — rather than to produce publishable numbers.</p>
+  <p>They also carry a regression check. Run 3 reproduces a result we already have from
+  the old pipeline, so if the new data and loaders are sound it should land close to
+  the known values. If it doesn't, nothing downstream is trustworthy.</p>
+</section>
+
+<hr>
+
+<section>
+  <div class="stage-head">
+    <span class="stage-num">STAGE 1</span>
+    <h2>Generate the data</h2>
+    <span class="chip ready">Run first</span>
+  </div>
+  <p class="col">One PBS job on Derecho <code>main</code>, 128 cores, roughly an hour.
+  Batched RK4 throughout — the per-trajectory <code>solve_ivp</code> loop in the original
+  generators would need about 700 core-hours for L96 against 10 here.</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Dataset</th><th>Design</th><th>Window</th><th>Stored step</th><th class="num">Size</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td><span class="tag">l96_100mtu</span></td><td class="num">1024 θ × 50</td><td class="num">100 MTU</td><td class="num">0.005 MTU</td><td class="num">295 GB</td><td>All L96 work. Replaces data that is transient over its first 0.64 MTU.</td></tr>
+      <tr><td><span class="tag">l63_paper_100mtu</span></td><td class="num">1024 θ × 50</td><td class="num">100 MTU</td><td class="num">0.01 MTU</td><td class="num">6 GB</td><td>Primary L63 regime — where every completed result lives.</td></tr>
+      <tr><td><span class="tag">l63_canonical_100mtu</span></td><td class="num">1024 θ × 50</td><td class="num">100 MTU</td><td class="num">0.01 MTU</td><td class="num">6 GB</td><td>ρ ≈ 28. Exists only so CES can be run on its own footing.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note col"><strong>Fixed in regeneration.</strong> 10 MTU spinup (the old L96
+  data discarded 0.1 MTU and never reached the attractor); rejection-truncated priors
+  instead of <code>np.clip</code>, which had stacked 10.5% of the L96 design on a single
+  boundary value; and a manifest recording the sampling-interval convention explicitly,
+  since L96 is stored at half the manuscript's Δt = 1.</div>
+</section>
+
+<hr>
+
+<section>
+  <div class="stage-head">
+    <span class="stage-num">STAGE A</span>
+    <h2>The validation twenty</h2>
+    <span class="chip next">Submit after Stage 1</span>
+  </div>
+  <p class="col">Casper GPU array, <code>-J 0-19</code>. Each element writes posterior
+  <em>samples</em>, so any metric can be recomputed later without retraining.</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th class="num">#</th><th>Configuration</th><th>Path it proves</th><th>Expected</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1</td><td><span class="tag">L63 paper · temporal · T=200 · Δt=1</span></td><td>LSTM encoder, workhorse config</td><td>High on all three</td></tr>
+      <tr><td class="num">2</td><td><span class="tag">L63 paper · temporal · T=5 · Δt=1</span></td><td>Short-window loader</td><td class="num">ρ → ~1.0 within-mode</td></tr>
+      <tr><td class="num">3</td><td><span class="tag">L63 paper · moments · T=1000 · Δt=1</span></td><td><strong>Regression check</strong> vs known pipeline</td><td class="num">≈ 0.99 / 0.65 / 0.97</td></tr>
+      <tr><td class="num">4</td><td><span class="tag">L63 paper · temporal · T=10000 · Δt=20</span></td><td>Long-window loader, encoder capacity</td><td>≥ summary at same T</td></tr>
+      <tr><td class="num">5</td><td><span class="tag">L63 paper · temporal · T=200 · Δt=50</span></td><td>Δt sweep</td><td>Collapse in ρ</td></tr>
+      <tr><td class="num">6</td><td><span class="tag">L63 paper · temporal · T=200 · Δt=1 · noise 0.05</span></td><td>Noise injection</td><td>Below run 1</td></tr>
+      <tr><td class="num">7</td><td><span class="tag">L63 paper · hybrid · T=10000 · Δt=20</span></td><td>Hybrid capacity control</td><td>≥ run 4</td></tr>
+      <tr><td class="num">8</td><td><span class="tag">L63 paper · moments · T=500 · Δt=1 · seed 0</span></td><td>Seed path, σ dip</td><td>Dip reproduces or not</td></tr>
+      <tr><td class="num">9</td><td><span class="tag">L96 · X · temporal · T=200 · Δt=1</span></td><td>L96 main path, 8 channels</td><td>F high, c/b weak</td></tr>
+      <tr><td class="num">10</td><td><span class="tag">L96 · Y · temporal · T=200 · Δt=1</span></td><td>64 channels, largest read</td><td>h/b high, F weak</td></tr>
+      <tr><td class="num">11</td><td><span class="tag">L96 · X · mean · T=1000 · Δt=1</span></td><td>Mean-summary path</td><td>F only</td></tr>
+      <tr><td class="num">12</td><td><span class="tag">L96 · XU · temporal · T=200 · Δt=1</span></td><td><strong>Derived observable</strong></td><td>Between X and XY</td></tr>
+      <tr><td class="num">13</td><td><span class="tag">L96 · U · temporal · T=200 · Δt=1</span></td><td>Parameterization output alone</td><td>Coupling params only</td></tr>
+      <tr><td class="num">14</td><td><span class="tag">L96 · X · temporal · T=10000 · Δt=20</span></td><td>Long window, 100 MTU</td><td class="num">c, b ≫ short-window</td></tr>
+      <tr><td class="num">15</td><td><span class="tag">L96 · XY · ces · T=10000 · Δt=1</span></td><td>CES observation map — feeds Stage C</td><td>Matches earlier 100 MTU run</td></tr>
+      <tr><td class="num">16</td><td><span class="tag">L96 · X · temporal · T=200 · Δt=20</span></td><td>Stride-2 conversion (L96 stores at Δt=0.5)</td><td>Near run 9</td></tr>
+      <tr><td class="num">17</td><td><span class="tag">L96 · X · temporal · T=200 · Δt=1 · noise 0.05</span></td><td>Noise on L96</td><td>Below run 9</td></tr>
+      <tr><td class="num">18</td><td><span class="tag">L96 · X · chunked · T=2000 · Δt=20</span></td><td>Chunked encoder</td><td>≥ unchunked</td></tr>
+      <tr><td class="num">19</td><td><span class="tag">L63 canonical · ces · T=1000 · Δt=1</span></td><td>Canonical regime — feeds Stage C</td><td>Sane posteriors</td></tr>
+      <tr><td class="num">20</td><td><span class="tag">L63 canonical · temporal · T=1000 · Δt=20</span></td><td>Canonical temporal</td><td>Sane posteriors</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Acceptance criteria before Stage B</h3>
+  <ul class="col">
+    <li><strong>Regression.</strong> Run 3 within ~0.05 of the known within-mode values. Not exact — the prior is resampled at 1024 θ rather than 256 — but a large gap means the loaders or the split are wrong.</li>
+    <li><strong>Capacity.</strong> Temporal ≥ summary at matched (T, Δt). The raw trajectory contains its own summaries, so any deficit is encoder failure and nothing else.</li>
+    <li><strong>Units.</strong> L96 at T=200, Δt=1 must read 400 stored samples and L63 200. This is the one place the Δt convention can silently go wrong.</li>
+    <li><strong>Stability.</strong> No run needing more than one divergence retry; no non-finite posterior draws.</li>
+    <li><strong>Ordering.</strong> Noise runs degrade monotonically; Δt=50 collapses relative to Δt=1.</li>
+  </ul>
+</section>
+
+<hr>
+
+<section>
+  <div class="stage-head">
+    <span class="stage-num">STAGE B</span>
+    <h2>The remaining runs</h2>
+    <span class="chip held">Held until A passes</span>
+  </div>
+  <p class="col">About 126 further elements. <code>manifest.py</code> is authoritative;
+  counts below are indicative. Elements are idempotent — a run whose JSON exists returns
+  immediately, so the array can be resubmitted after a partial failure.</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Group</th><th class="num">Runs</th><th>Why it is in the set</th></tr></thead>
+    <tbody>
+      <tr><td>L63 temporal, main + long windows</td><td class="num">9</td><td>Every published temporal number uses the leaky by-trajectory split and cannot be scored against held-out θ.</td></tr>
+      <tr><td>L63 Δt sweep</td><td class="num">6</td><td>Locates the boundary between the two identifiability mechanisms.</td></tr>
+      <tr><td>L63 summaries at long windows</td><td class="num">9</td><td>Whether the σ ceiling is genuinely flat out to 100 MTU.</td></tr>
+      <tr><td>L96 temporal, X and Y, all windows</td><td class="num">16</td><td>All L96 tables regenerate — the old data is transient.</td></tr>
+      <tr><td>L96 Δt sweeps, X and Y</td><td class="num">14</td><td>Y is far more Δt-sensitive than X; c collapses 0.78 → 0.28 at one doubling.</td></tr>
+      <tr><td>L96 summaries, X and Y</td><td class="num">16</td><td>Replaces Tables III–IV.</td></tr>
+      <tr><td>L96 XU and U observables</td><td class="num">16</td><td>Observable that is a derived diagnostic, not a state variable.</td></tr>
+      <tr><td>L96 CES feature runs</td><td class="num">8</td><td>The amortized side of the Stage C comparison.</td></tr>
+      <tr><td>Noise sweeps, both systems</td><td class="num">20</td><td>Separates the two mechanisms without appealing to analytic structure.</td></tr>
+      <tr><td>Capacity controls: hybrid and chunked</td><td class="num">18</td><td>Distinguishes "information absent" from "encoder failed".</td></tr>
+      <tr><td>Seed repeats</td><td class="num">3</td><td>First run-to-run error bars in the project.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<hr>
+
+<section>
+  <div class="stage-head">
+    <span class="stage-num">STAGE C</span>
+    <h2>Calibrate–Emulate–Sample</h2>
+    <span class="chip held">Held until B is under way</span>
+  </div>
+  <p class="col">Derecho <code>main</code>, roughly two hours. The protocol as CES actually
+  specifies it: ensemble Kalman calibration against the <em>true forward model</em>,
+  emulator trained on the EKS particles, MCMC over the emulator. About one core-hour of
+  EKS per observation.</p>
+
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Configuration</th><th class="num">Window</th><th class="num">Truths</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>L63 canonical</td><td class="num">10 MTU</td><td class="num">6</td><td>Both the regime and the window CES uses for Lorenz-63.</td></tr>
+      <tr><td>L63 paper regime</td><td class="num">10 MTU</td><td class="num">6</td><td>So the comparison also exists where every other result lives.</td></tr>
+      <tr><td>L96</td><td class="num">100 MTU</td><td class="num">6</td><td>Same four parameters and same window as the CES Lorenz-96 experiment.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="note caution col"><strong>Reported as posterior contours, not R².</strong>
+  CES delivers a posterior for one observation and is not amortized; R² across held-out θ
+  is our metric imposed on a method never designed to produce it. The gold-standard
+  reference — MCMC with the true forward model — is affordable for L63 and not for L96 at
+  100 MTU, where one likelihood call needs a 220,000-step integration.</div>
+</section>
+
+<hr>
+
+<section class="col">
+  <h2>Decisions already settled</h2>
+
+  <h3>L63 keeps its own regime; canonical is added only for CES</h3>
+  <p>The existing regime holds every completed result, and its sampling result is sharper
+  than canonical would give: a 19-step decorrelation time makes the observed survival to
+  Δt = 20 and collapse by Δt = 50 read as one and three decorrelation times. Generating a
+  canonical ensemble also makes good on placeholder option (b) already offered under
+  Major 4.</p>
+
+  <h3>Noise is a required experiment, not a robustness check</h3>
+  <p>Recovery by local inversion of the vector field depends on finite-differencing the
+  state, which noise destroys; recovery from attractor statistics averages it down. The
+  sweep therefore separates the two mechanisms empirically, with no appeal to analytic
+  structure — and a result that survives only at zero noise is a result about an
+  idealized system rather than about calibration.</p>
+
+  <h3>An observable that is not a state variable</h3>
+  <p>In the two-scale L96 the fast variables are the subgrid process and their aggregate
+  effect on the slow equation, U<sub>k</sub> = (hc/b)·Σ<sub>j</sub>Y<sub>j,k</sub>, is
+  what a parameterization emulates. Conditioning on <span class="tag">XU</span> means
+  observing the resolved state and the closure's output but never the subgrid itself,
+  which is the realistic case. It costs no new simulations — U is computed from stored X
+  and Y.</p>
+
+  <h3>Encoder capacity is measured, not assumed away</h3>
+  <p>Falling R² at long T is ambiguous between missing information and an encoder that
+  cannot extract it. Three controls resolve it: the temporal-minus-summary gap (free, and
+  logically must be non-negative), hybrid conditioning that hands the encoder the
+  summaries instead of making it learn them, and chunked encoding that bounds recurrent
+  depth as T grows.</p>
+</section>
+
+<hr>
+
+<section class="col">
+  <h2>Still needed</h2>
+  <ol>
+    <li>PBS account code for <code>#PBS -A</code></li>
+    <li>Conda environment name on glade</li>
+    <li>Casper GPU for training, or CPU on Derecho?</li>
+    <li>Confirmation that ~146 total runs is acceptable scope</li>
+  </ol>
+  <p>Code lives at <code>/glade/work/sshamekh/param-estim/cluster</code>, data and results
+  at <code>/glade/derecho/scratch/sshamekh/param-estim-data</code>.
+  <code>manifest.py --list</code> prints every run with its array index.</p>
+</section>
+
+<footer>
+  Nothing is submitted from this plan. Stage 1 and Stage A are ready to go once the four
+  items above are settled.
+</footer>
+
+</div>
