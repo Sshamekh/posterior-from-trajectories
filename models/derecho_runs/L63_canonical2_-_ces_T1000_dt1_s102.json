@@ -1,0 +1,49 @@
+{
+  "seed": 102,
+  "dataset": "l63_canonical2_100mtu",
+  "system": "L63",
+  "variables": "-",
+  "features": "ces",
+  "T": 1000,
+  "dt": 1,
+  "noise": 0.0,
+  "idx": 165,
+  "tag": "L63_canonical2_-_ces_T1000_dt1_s102",
+  "r2": [
+    0.9861503354554259,
+    0.8380110390167768,
+    0.977316327417014
+  ],
+  "r2_within_mode": [
+    0.9861503354554259,
+    0.8380110390167768,
+    0.977316327417014
+  ],
+  "n_modes": 1,
+  "mode_counts": [
+    7650
+  ],
+  "val_nll": -1.2993258602167266,
+  "train_time_min": 2.090026124318441,
+  "n_retries": 0,
+  "lr_used": 0.009,
+  "inference_time_per_obs_s": 0.016157661855610368,
+  "n_test": 7650,
+  "cond_shape": [
+    1,
+    9
+  ],
+  "r2_raw_unrestricted": [
+    0.9860045313835144,
+    0.8373892307281494,
+    0.9773090481758118
+  ],
+  "frac_draws_outside_prior": 0.05622372549019605,
+  "n_obs_too_thin": 0,
+  "support_restricted": true,
+  "coverage90": [
+    0.9733333333333334,
+    0.9035294117647059,
+    0.9006535947712418
+  ]
+}
