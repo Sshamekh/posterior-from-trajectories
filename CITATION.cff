@@ -10,6 +10,8 @@ authors:
     given-names: Viviana
     affiliation: "CUNY New York City College of Technology"
 repository-code: "https://github.com/Sshamekh/posterior-from-trajectories"
+doi: 10.5281/zenodo.25016425
+version: v1.0.0
 license: MIT
 preferred-citation:
   type: article

@@ -1,5 +1,7 @@
 # posterior-from-trajectories
 
+[![DOI](https://zenodo.org/badge/github/1183405692.svg)](https://doi.org/10.5281/zenodo.25016425)
+
 Code, results and figures for
 
 > S. Shamekh and V. Acquaviva, *Linking Dynamical Time Scales and Experimental Design to Parameter Identifiability from Time-Series Observations*.
@@ -99,5 +101,6 @@ seeds, about 40 MB) so they can be committed. Posterior draws and the other
 
 ## Citation
 
-Please cite the paper. A Zenodo DOI for this repository and for the
-checkpoint archive will be added on acceptance.
+Please cite the paper and the archived software release,
+[doi:10.5281/zenodo.25016425](https://doi.org/10.5281/zenodo.25016425)
+(concept DOI, resolves to the latest version).
