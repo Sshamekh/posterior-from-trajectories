@@ -2,8 +2,7 @@
 
 Code, results and figures for
 
-> S. Shamekh and V. Acquaviva, *What Is Observed, Not How Long, Decides Which
-> Parameters of a Multiscale Chaotic Model Can Be Identified*.
+> S. Shamekh and V. Acquaviva, *Linking Dynamical Time Scales and Experimental Design to Parameter Identifiability from Time-Series Observations*.
 
 Conditional normalizing flows are trained to return the posterior over the
 parameters of Lorenz-63 and two-scale Lorenz-96 given a stored time series, a
