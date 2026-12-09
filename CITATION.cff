@@ -13,7 +13,7 @@ repository-code: "https://github.com/Sshamekh/posterior-from-trajectories"
 license: MIT
 preferred-citation:
   type: article
-  title: "What Is Observed, Not How Long, Decides Which Parameters of a Multiscale Chaotic Model Can Be Identified"
+  title: "Linking Dynamical Time Scales and Experimental Design to Parameter Identifiability from Time-Series Observations"
   authors:
     - family-names: Shamekh
       given-names: Sara
