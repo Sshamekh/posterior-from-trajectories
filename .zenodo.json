@@ -1,0 +1,12 @@
+{
+  "title": "posterior-from-trajectories: code and results for \"What Is Observed, Not How Long, Decides Which Parameters of a Multiscale Chaotic Model Can Be Identified\"",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Shamekh, Sara", "affiliation": "Courant Institute of Mathematical Sciences, New York University"},
+    {"name": "Acquaviva, Viviana", "affiliation": "CUNY New York City College of Technology"}
+  ],
+  "description": "Conditional normalizing flows that return the posterior over the parameters of Lorenz-63 and two-scale Lorenz-96 given a stored time series, a summary of it, or both, compared against a Gaussian-process emulator with MCMC and against Calibrate-Emulate-Sample. Includes the training and evaluation pipeline, the reports the manuscript tables were produced from, the manuscript figures, and the flow checkpoints behind the figures.",
+  "keywords": ["parameter estimation", "simulation-based inference", "normalizing flows", "Lorenz-63", "Lorenz-96", "chaotic dynamics", "identifiability", "Calibrate-Emulate-Sample"],
+  "license": "MIT",
+  "access_right": "open"
+}
