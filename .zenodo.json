@@ -1,5 +1,5 @@
 {
-  "title": "posterior-from-trajectories: code and results for \"What Is Observed, Not How Long, Decides Which Parameters of a Multiscale Chaotic Model Can Be Identified\"",
+  "title": "posterior-from-trajectories: code and results for \"Linking Dynamical Time Scales and Experimental Design to Parameter Identifiability from Time-Series Observations\"",
   "upload_type": "software",
   "creators": [
     {"name": "Shamekh, Sara", "affiliation": "Courant Institute of Mathematical Sciences, New York University"},
